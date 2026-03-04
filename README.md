@@ -1,1 +1,1 @@
-# REDU-O-DE-DIMENSIONALIDADE-MEDICAS
+# Reducao de dimencionalidade
